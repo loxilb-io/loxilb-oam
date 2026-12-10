@@ -27,7 +27,7 @@ RUN go build -trimpath -ldflags="-X main.version=${VERSION}" -o loxilb-oam . && 
     go build -trimpath -o reset_admin ./cmd/reset_admin
 
 # ---- Runtime stage: minimal Alpine with just the binaries ----
-FROM alpine:3.24
+FROM alpine:3.25
 
 WORKDIR /app
 
